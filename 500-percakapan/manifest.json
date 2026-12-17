@@ -1,0 +1,24 @@
+{
+  "name": "500 Percakapan & 1000 Quotes Bahasa Inggris",
+  "short_name": "500 English",
+  "description": "Aplikasi belajar bahasa Inggris offline berisi 500 percakapan 5 bab (Beginner hingga Advanced) dan 1000 quotes berbobot dengan terjemahan Indonesia yang bisa disembunyikan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
