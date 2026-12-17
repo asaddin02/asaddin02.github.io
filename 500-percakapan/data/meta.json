@@ -194,35 +194,35 @@
    "title": "Philosophy",
    "title_id": "Filsafat & Kata Mutiara",
    "blurb": "Ngobrol pelan soal hidup, sabar, takut, dan makna.",
-   "total": 100,
+   "total": 1000,
    "levels": [
     {
      "tier": 1,
-     "count": 20,
+     "count": 200,
      "from": 1,
      "to": 200
     },
     {
      "tier": 2,
-     "count": 20,
+     "count": 200,
      "from": 201,
      "to": 400
     },
     {
      "tier": 3,
-     "count": 20,
+     "count": 200,
      "from": 401,
      "to": 600
     },
     {
      "tier": 4,
-     "count": 20,
+     "count": 200,
      "from": 601,
      "to": 800
     },
     {
      "tier": 5,
-     "count": 20,
+     "count": 200,
      "from": 801,
      "to": 1000
     }
@@ -256,5 +256,5 @@
    }
   ]
  },
- "version": "16a00592f6"
+ "version": "d6add31578"
 }

@@ -1,6 +1,6 @@
 /* Service worker: app shell precache + on-demand content cache.
    VERSION is rewritten by tools/build.py whenever content or code changes. */
-const VERSION = "16a00592f6";
+const VERSION = "d6add31578";
 const SHELL = `e5k-shell-${VERSION}`;
 const DATA = `e5k-data-${VERSION}`;
 const SHELL_FILES = [
