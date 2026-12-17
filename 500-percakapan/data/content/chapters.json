@@ -1,0 +1,32 @@
+[
+ {
+  "id": 1,
+  "title": "Daily Conversation",
+  "title_id": "Percakapan Sehari-hari",
+  "blurb": "Kafe, kantor pos, kencan, sampai curhat larut malam."
+ },
+ {
+  "id": 2,
+  "title": "Interview",
+  "title_id": "Wawancara",
+  "blurb": "Dari kasir toko buku sampai panel beasiswa dan direktur."
+ },
+ {
+  "id": 3,
+  "title": "Podcast",
+  "title_id": "Podcast",
+  "blurb": "Obrolan panjang soal sains, budaya, film, dan gaya hidup."
+ },
+ {
+  "id": 4,
+  "title": "Professional",
+  "title_id": "Profesional & Kerja",
+  "blurb": "Standup pagi, anggaran, negosiasi, sampai rapat direksi."
+ },
+ {
+  "id": 5,
+  "title": "Philosophy",
+  "title_id": "Filsafat & Kata Mutiara",
+  "blurb": "Ngobrol pelan soal hidup, sabar, takut, dan makna."
+ }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "name": "500 English — Percakapan & Quotes Bahasa Inggris",
+  "short_name": "500 English",
+  "description": "Belajar bahasa Inggris lewat percakapan nyata bertingkat (Beginner sampai Advanced) dan quotes dengan terjemahan Indonesia yang bisa disembunyikan. Bisa dipakai offline.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lanjut baca",
+      "url": "./#/lanjut"
+    },
+    {
+      "name": "Quotes",
+      "url": "./#/quotes"
+    }
+  ]
+}

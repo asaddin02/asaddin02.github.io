@@ -1,0 +1,260 @@
+{
+ "band": 200,
+ "levels": [
+  {
+   "tier": 1,
+   "name": "Beginner",
+   "name_id": "Pemula",
+   "cefr": "A1–A2"
+  },
+  {
+   "tier": 2,
+   "name": "Elementary",
+   "name_id": "Dasar",
+   "cefr": "A2–B1"
+  },
+  {
+   "tier": 3,
+   "name": "Intermediate",
+   "name_id": "Menengah",
+   "cefr": "B1–B2"
+  },
+  {
+   "tier": 4,
+   "name": "Upper-Intermediate",
+   "name_id": "Menengah Atas",
+   "cefr": "B2–C1"
+  },
+  {
+   "tier": 5,
+   "name": "Advanced",
+   "name_id": "Mahir",
+   "cefr": "C1–C2"
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "title": "Daily Conversation",
+   "title_id": "Percakapan Sehari-hari",
+   "blurb": "Kafe, kantor pos, kencan, sampai curhat larut malam.",
+   "total": 1000,
+   "levels": [
+    {
+     "tier": 1,
+     "count": 200,
+     "from": 1,
+     "to": 200
+    },
+    {
+     "tier": 2,
+     "count": 200,
+     "from": 201,
+     "to": 400
+    },
+    {
+     "tier": 3,
+     "count": 200,
+     "from": 401,
+     "to": 600
+    },
+    {
+     "tier": 4,
+     "count": 200,
+     "from": 601,
+     "to": 800
+    },
+    {
+     "tier": 5,
+     "count": 200,
+     "from": 801,
+     "to": 1000
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Interview",
+   "title_id": "Wawancara",
+   "blurb": "Dari kasir toko buku sampai panel beasiswa dan direktur.",
+   "total": 1000,
+   "levels": [
+    {
+     "tier": 1,
+     "count": 200,
+     "from": 1,
+     "to": 200
+    },
+    {
+     "tier": 2,
+     "count": 200,
+     "from": 201,
+     "to": 400
+    },
+    {
+     "tier": 3,
+     "count": 200,
+     "from": 401,
+     "to": 600
+    },
+    {
+     "tier": 4,
+     "count": 200,
+     "from": 601,
+     "to": 800
+    },
+    {
+     "tier": 5,
+     "count": 200,
+     "from": 801,
+     "to": 1000
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Podcast",
+   "title_id": "Podcast",
+   "blurb": "Obrolan panjang soal sains, budaya, film, dan gaya hidup.",
+   "total": 1000,
+   "levels": [
+    {
+     "tier": 1,
+     "count": 200,
+     "from": 1,
+     "to": 200
+    },
+    {
+     "tier": 2,
+     "count": 200,
+     "from": 201,
+     "to": 400
+    },
+    {
+     "tier": 3,
+     "count": 200,
+     "from": 401,
+     "to": 600
+    },
+    {
+     "tier": 4,
+     "count": 200,
+     "from": 601,
+     "to": 800
+    },
+    {
+     "tier": 5,
+     "count": 200,
+     "from": 801,
+     "to": 1000
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Professional",
+   "title_id": "Profesional & Kerja",
+   "blurb": "Standup pagi, anggaran, negosiasi, sampai rapat direksi.",
+   "total": 1000,
+   "levels": [
+    {
+     "tier": 1,
+     "count": 200,
+     "from": 1,
+     "to": 200
+    },
+    {
+     "tier": 2,
+     "count": 200,
+     "from": 201,
+     "to": 400
+    },
+    {
+     "tier": 3,
+     "count": 200,
+     "from": 401,
+     "to": 600
+    },
+    {
+     "tier": 4,
+     "count": 200,
+     "from": 601,
+     "to": 800
+    },
+    {
+     "tier": 5,
+     "count": 200,
+     "from": 801,
+     "to": 1000
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Philosophy",
+   "title_id": "Filsafat & Kata Mutiara",
+   "blurb": "Ngobrol pelan soal hidup, sabar, takut, dan makna.",
+   "total": 100,
+   "levels": [
+    {
+     "tier": 1,
+     "count": 20,
+     "from": 1,
+     "to": 200
+    },
+    {
+     "tier": 2,
+     "count": 20,
+     "from": 201,
+     "to": 400
+    },
+    {
+     "tier": 3,
+     "count": 20,
+     "from": 401,
+     "to": 600
+    },
+    {
+     "tier": 4,
+     "count": 20,
+     "from": 601,
+     "to": 800
+    },
+    {
+     "tier": 5,
+     "count": 20,
+     "from": 801,
+     "to": 1000
+    }
+   ]
+  }
+ ],
+ "quotes": {
+  "total": 962,
+  "cats": {
+   "Cinema & Film": 100,
+   "Animation & Series": 89,
+   "Stoicism & Philosophy": 100,
+   "Eastern Wisdom": 100,
+   "Modern Philosophy": 100,
+   "Literature & Books": 100,
+   "Science & Curiosity": 100,
+   "Leadership & Courage": 96,
+   "Craft & Excellence": 16,
+   "Strategy & Leverage": 15,
+   "Mastery & Mindset": 17,
+   "Decision-Making & Wisdom": 12,
+   "Habits & Discipline": 12,
+   "Deep Work & Focus": 5,
+   "Resilience & Grit": 12,
+   "Timeless Proverbs & Poetry": 88
+  },
+  "chunks": [
+   {
+    "file": "q01.json",
+    "count": 962
+   }
+  ]
+ },
+ "version": "16a00592f6"
+}
