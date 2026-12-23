@@ -230,31 +230,47 @@
   }
  ],
  "quotes": {
-  "total": 962,
+  "total": 5000,
   "cats": {
-   "Cinema & Film": 100,
-   "Animation & Series": 89,
-   "Stoicism & Philosophy": 100,
-   "Eastern Wisdom": 100,
-   "Modern Philosophy": 100,
-   "Literature & Books": 100,
-   "Science & Curiosity": 100,
-   "Leadership & Courage": 96,
-   "Craft & Excellence": 16,
-   "Strategy & Leverage": 15,
-   "Mastery & Mindset": 17,
-   "Decision-Making & Wisdom": 12,
-   "Habits & Discipline": 12,
-   "Deep Work & Focus": 5,
-   "Resilience & Grit": 12,
-   "Timeless Proverbs & Poetry": 88
+   "Cinema & Film": 253,
+   "Literature & Books": 736,
+   "Animation & Series": 143,
+   "Resilience & Grit": 224,
+   "Stoicism & Philosophy": 354,
+   "Timeless Proverbs & Poetry": 834,
+   "Eastern Wisdom": 269,
+   "Modern Philosophy": 441,
+   "Science & Curiosity": 166,
+   "Strategy & Leverage": 155,
+   "Leadership & Courage": 205,
+   "Craft & Excellence": 206,
+   "Mastery & Mindset": 310,
+   "Decision-Making & Wisdom": 356,
+   "Habits & Discipline": 267,
+   "Deep Work & Focus": 81
   },
   "chunks": [
    {
     "file": "q01.json",
-    "count": 962
+    "count": 1000
+   },
+   {
+    "file": "q02.json",
+    "count": 1000
+   },
+   {
+    "file": "q03.json",
+    "count": 1000
+   },
+   {
+    "file": "q04.json",
+    "count": 1000
+   },
+   {
+    "file": "q05.json",
+    "count": 1000
    }
   ]
  },
- "version": "d6add31578"
+ "version": "16ed91d713"
 }
